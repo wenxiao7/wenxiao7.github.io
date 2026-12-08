@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 # 💻 About Me
-I am a PhD student in Statistics and Data Science at UCLA under the supervision of Prof. Ying Nian Wu. I received my M.S. in Statistics at UCLA. I received my B.Eng in Computer Science and Engineering at the Chinese University of Hong Kong in 2024, advised by [Prof. Baoxiang Wang](https://bxiangwang.github.io/).
+I am a PhD student in Statistics and Data Science at UCLA under the supervision of Prof. Ying Nian Wu. I received my M.S. in Statistics at UCLA. I received my B.Eng in Computer Science and Engineering at the Chinese University of Hong Kong in 2024, advised by Prof. Baoxiang Wang.
 
 My research focuses on **LLM Post-training, reinforcement learning, and recursive self-improvement (RSI)**.
 

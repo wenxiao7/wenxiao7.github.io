@@ -40,7 +40,6 @@
   category: conference
   venue: AAAI 2027
   url: https://arxiv.org/abs/2612.05292
-  link_title: true
   date: '2027'
 - title: Low-Rank Hierarchical Merging for Efficient Long-to-Short Reasoning
   authors:
