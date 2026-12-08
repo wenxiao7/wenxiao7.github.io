@@ -10,9 +10,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 # 💻 About Me
-I am a PhD student. I previously completed my M.S. in Statistics at UCLA under the supervision of [Prof. Ying Nian Wu](http://www.stat.ucla.edu/~ywu/). I received my B.Eng in Computer Science and Engineering at the Chinese University of Hong Kong in 2024, advised by [Prof. Baoxiang Wang](https://bxiangwang.github.io/).
+I am a PhD student in Statistics and Data Science at UCLA under the supervision of Prof. Ying Nian Wu. I received my M.S. in Statistics at UCLA. I received my B.Eng in Computer Science and Engineering at the Chinese University of Hong Kong in 2024, advised by [Prof. Baoxiang Wang](https://bxiangwang.github.io/).
 
-My research focuses on **large language models, reinforcement learning, and self-evolving agents**.
+My research focuses on **LLM Post-training, reinforcement learning, and recursive self-improvement (RSI)**.
 
 ✨ **I am looking for 2027 internship opportunities. If your team is hiring, please feel free to contact me at [wenxiao0367@ucla.edu](mailto:wenxiao0367@ucla.edu).**
 
@@ -25,7 +25,7 @@ My research focuses on **large language models, reinforcement learning, and self
 
 <span class="anchor" id="honors-and-awards"></span>
 # 🎖 Honors and Awards
-- UCLA Scholarship (US$10,000+).
+- UCLA Scholarship (US$20,000+).
 - UCLA Early Admission Nomination (3/390).
 - Bowen First Class Scholarship (Top 1%), The Chinese University of Hong Kong(SZ).
 - CUHK Summer Program Scholarship.
@@ -36,7 +36,7 @@ My research focuses on **large language models, reinforcement learning, and self
 <span class="anchor" id="education"></span>
 # 📖 Education
 - Sep 2024 – June 2026, M.S in Statistics, Department of Statistics & Data Science, University of California Los Angeles (3.9/4.0).
-- Sep 2020 – July 2024, B.Eng in Computer Science and Engineering, School of Data Science, The Chinese University of Hong Kong(SZ).
+- Sep 2020 – July 2024, B.Eng in Computer Science and Engineering, School of Data Science, The Chinese University of Hong Kong.
 
 <p></p>
 <br><br> <!-- two blank lines -->
