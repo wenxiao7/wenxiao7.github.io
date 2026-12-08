@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 # 💻 About Me
-I am Wenxiao Zhao, a second-year Master's student in the Department of Statistics & Data Science, University of California Los Angeles, advised by [Prof. Ying Nian Wu](http://www.stat.ucla.edu/~ywu/). I received my B.Eng in Computer Science and Engineering at the Chinese University of Hong Kong in 2024, advised by [Prof. Baoxiang Wang](https://bxiangwang.github.io/).
+I am a PhD student. I previously completed my M.S. in Statistics at UCLA under the supervision of [Prof. Ying Nian Wu](http://www.stat.ucla.edu/~ywu/). I received my B.Eng in Computer Science and Engineering at the Chinese University of Hong Kong in 2024, advised by [Prof. Baoxiang Wang](https://bxiangwang.github.io/).
 
 My research focuses on **large language models, reinforcement learning, and self-evolving agents**.
 
