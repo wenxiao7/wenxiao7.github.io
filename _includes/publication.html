@@ -1,6 +1,12 @@
 {% assign paper = include.paper %}
 <article class="publication">
   <div class="publication__venue">{{ paper.venue | escape }}</div>
-  <h3 class="publication__title">{{ paper.title | escape }}</h3>
+  <h3 class="publication__title">
+    {% if paper.link_title and paper.url %}
+      <a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a>
+    {% else %}
+      {{ paper.title | escape }}
+    {% endif %}
+  </h3>
   <p class="publication__authors">{% for author in paper.authors %}{% if author == "Wenxiao Zhao" %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
 </article>
